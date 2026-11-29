@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-29",
+ "excluded_columns": {
+  "commitments": [
+   "enriched_at",
+   "enrich_status"
+  ],
+  "filings": [],
+  "order_wins": [
+   "enriched_at",
+   "enrich_status"
+  ]
+ },
+ "format": "river-snapshot/1",
+ "how_to_verify": "Each row hash is sha256(table + '\\n' + canonical JSON of the row without excluded columns, keys sorted, no spaces). A table root is sha256 of its row hashes sorted by row id and joined by newlines. The root is sha256 of the lines: format, date, then 'table:table_root' sorted by table.",
+ "root_sha256": "4392bd60d5f16617fd78fbe9a267e8a1047be885e85efeabb4d9fb0ace9a321a",
+ "rows": {
+  "commitments": 657,
+  "filings": 58406,
+  "order_wins": 4338,
+  "targets": 44
+ },
+ "table_roots": {
+  "commitments": "234145bdb59c8dce1618bc75c1175bc98b5d5454b181f080861f2c34a92c1730",
+  "filings": "ce4c4ae3f897117aedabe6875e499bd48795674cd6717300491fcc0d537b5d3a",
+  "order_wins": "82341cbd283c9b575df00a7212cc7aec347c1e07c9b18c5f0c620a1a921a4db1",
+  "targets": "8994ef87e0120389953be47e0c1080c090a82daea1f08a33c1f80d6741552023"
+ },
+ "taken_at_utc": "2026-11-29T16:01:27Z"
+}
