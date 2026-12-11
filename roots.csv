@@ -15,3 +15,4 @@ date,root_sha256,format,rows
 2026-12-08,e75d0310d406e432c8f3ca4e9761fd468abb417352bc0dc88cee4d7c096f825d,river-snapshot/1,commitments=657;filings=58889;order_wins=4683;targets=44
 2026-12-09,8758281dc7abb4abf22eadb4e943769761847fb4083797cf47ba38b5266fc4b1,river-snapshot/1,commitments=657;filings=58905;order_wins=4685;targets=44
 2026-12-10,c436ef39609f05635aa8ebb804ae2fb9394fae2bcc76a342a24fc2001ca5c5a8,river-snapshot/1,commitments=657;filings=58960;order_wins=4695;targets=44
+2026-12-11,f13c01a0628a0840a198e06ce6021c32b92df5cc764383b10fdce983f4bc2160,river-snapshot/1,commitments=657;filings=59019;order_wins=4707;targets=44
