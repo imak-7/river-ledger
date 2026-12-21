@@ -1,0 +1,69 @@
+{
+ "built_from": {
+  "commitments_root_sha256": "234145bdb59c8dce1618bc75c1175bc98b5d5454b181f080861f2c34a92c1730",
+  "ledger": "https://github.com/imak-7/river-ledger (roots.csv, proofs/2026-12-21.ots)",
+  "snapshot_date": "2026-12-21",
+  "snapshot_root_sha256": "aaad790a6804caff74aa9864a9847b30de28c754bc3d880d6c3fe02ce0888aef",
+  "targets_root_sha256": "8994ef87e0120389953be47e0c1080c090a82daea1f08a33c1f80d6741552023"
+ },
+ "by_due_month": {
+  "2026-12": 26,
+  "2027-01": 5,
+  "2027-02": 3,
+  "2027-03": 232,
+  "2027-04": 3,
+  "2027-06": 2,
+  "2027-07": 2,
+  "2027-08": 4,
+  "2027-09": 3,
+  "2027-11": 3,
+  "2027-12": 2,
+  "2028-02": 1,
+  "2028-03": 33,
+  "2028-05": 7,
+  "2028-07": 1,
+  "2028-08": 5,
+  "2029-03": 9,
+  "2029-05": 7,
+  "2029-06": 2,
+  "2029-07": 3,
+  "2029-08": 2,
+  "2030-03": 14,
+  "2030-05": 1,
+  "2030-08": 1,
+  "2031-03": 6,
+  "2032-03": 2,
+  "2032-07": 1
+ },
+ "by_metric": {
+  "capacity": 80,
+  "capex": 22,
+  "debt": 9,
+  "margin": 44,
+  "none": 14,
+  "other": 92,
+  "revenue": 87,
+  "stores": 32
+ },
+ "by_resolution_class": {
+  "company_disclosure": 112,
+  "financial_results": 162,
+  "hand_built": 14,
+  "unclassified": 92
+ },
+ "companies": 44,
+ "format": "river-questions/1",
+ "freeze_date": "2026-12-21",
+ "how_to_verify": "sha256 of questions.jsonl must equal questions_sha256. Each question's row_sha256 must appear in that snapshot's row_hashes for its source_table, and recomputing it from the snapshot row (snapshot.py --verify) must match. The snapshot root is in the public ledger.",
+ "not_a_verdict": "A private test set. River's public pages do not say whether any promise was kept.",
+ "questions": 380,
+ "questions_sha256": "ab3b29e1c2418d9549c3d5f847feb44bec1807aa4f994c17f97343fc324340fa",
+ "rules": [
+  "Built only from the sealed snapshot of the freeze date, never the live database.",
+  "Commitments: every row with due_on after the freeze date.",
+  "Targets: every hand-built target with due_by after the freeze date and no outcome filing yet.",
+  "Nothing filtered on gradability; resolution_class says how an answer would arrive.",
+  "Answers must use only information filed on or before the freeze date.",
+  "A frozen set is never rewritten. New questions go into a new freeze with its own date."
+ ]
+}
