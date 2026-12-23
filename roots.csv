@@ -27,3 +27,4 @@ date,root_sha256,format,rows
 2026-12-20,e10d7fcc593ff9a4875eb36af9b0cb3d17bb735597534f7e12f05cb9d0afcb93,river-snapshot/1,commitments=657;filings=59412;order_wins=4806;targets=44
 2026-12-21,aaad790a6804caff74aa9864a9847b30de28c754bc3d880d6c3fe02ce0888aef,river-snapshot/1,commitments=657;filings=59424;order_wins=4810;targets=44
 2026-12-22,ef745ad02dd92713d7d3df37afaf8d4bbeed860d47fd792a11231be9bba6ac0a,river-snapshot/1,commitments=665;filings=59480;order_wins=4819;targets=44
+2026-12-23,fb4b6b03d00d0c4abe65b1b1a4758d3489144762c892b53acb3323ac6425f675,river-snapshot/1,commitments=665;filings=59585;order_wins=4838;targets=88
