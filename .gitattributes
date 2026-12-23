@@ -1,0 +1,3 @@
+# Proofs cover exact bytes: git must not touch line endings here.
+*.json -text
+*.ots -text
